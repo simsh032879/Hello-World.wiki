@@ -1,16 +1,7 @@
-##제목
+##자바 프로그램
 
-* 리스트 1
-* 리스트 2
+* 이클립스 상단에 있는 파일을 눌러 새 프로젝트와 클래스를 만든다.
+* 그리고 원하는 코드를 작성한다
 
->여기는 인용문
+>팁:단축기를 외워 클릭수를 최소화 한다
 
-```
-public class HelloWorld {
-    public static void main(String[] args) {
-    	System.out.println("Hi World");
-    	System.out.println("HelloWorld");
-    
-    }
-}
-```
